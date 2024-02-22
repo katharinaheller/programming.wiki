@@ -1,6 +1,4 @@
-
-
-## Inhaltsverzeichnis
+# Inhaltsverzeichnis
 
 1. **Überblick**
 2. **Installationsanleitung**
@@ -8,6 +6,7 @@
     1. Tägliche Programmieraufgaben
     2. Diskussionen
 4. **Beitragende**
+5. **Lizenz**
 
 ---
 
@@ -34,13 +33,20 @@ Die täglichen Programmieraufgaben sind im Verzeichnis `.daily_programming` zu f
 
 ### 3.2 Diskussionen
 
-Weitere Erklärungen zu den Code-Prinzipien, Motivationen und grundlegenden Konzepten sind in den Diskussionen zu finden. Diese können unter dem folgenden Link eingesehen werden: https://github.com/katharinaheller/programmieren/discussions
+Weitere Erklärungen zu den Code-Prinzipien, Motivationen und grundlegenden Konzepten sind in den Diskussionen zu finden. Diese können unter dem folgenden Link eingesehen werden: [Link zu den Diskussionen](https://github.com/katharinaheller/programmieren/discussions)
 
 ---
 
 ## 4. Beitragende
 
 Dieses Projekt wird von Katharina Heller allein entwickelt und gepflegt.
+
+---
+
+## 5. Lizenz
+
+Dieses Projekt ist unter der MIT-Lizenz lizenziert. Weitere Informationen findest du in der [LICENSE](https://github.com/katharinaheller/programmieren/blob/main/LICENSE)-Datei.
+
 
 ---
 ---
