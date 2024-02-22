@@ -91,4 +91,4 @@ This project is solely developed and maintained by Katharina Heller.
 
 ## 5. License
 
-This project is licensed under the [MIT License](LICENSE). See the [LICENSE](LICENSE) file for more information.
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/katharinaheller/programmieren/blob/main/LICENSE) file for more information.
