@@ -44,7 +44,7 @@ Dieses Projekt wird von Katharina Heller allein entwickelt und gepflegt.
 
 ---
 ---
-# Table of Contents
+## Table of Contents
 
 1. **Overview**
 2. **Installation Guide**
