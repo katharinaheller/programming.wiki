@@ -34,7 +34,7 @@ Die täglichen Programmieraufgaben sind im Verzeichnis `.daily_programming` zu f
 
 ### 3.2 Diskussionen
 
-Weitere Erklärungen zu den Code-Prinzipien, Motivationen und grundlegenden Konzepten sind in den Diskussionen zu finden. Diese können unter dem folgenden Link eingesehen werden: [Link zu den Diskussionen](Link hier einfügen)
+Weitere Erklärungen zu den Code-Prinzipien, Motivationen und grundlegenden Konzepten sind in den Diskussionen zu finden. Diese können unter dem folgenden Link eingesehen werden: https://github.com/katharinaheller/programmieren/discussions
 
 ---
 
