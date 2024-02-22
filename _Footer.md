@@ -44,7 +44,7 @@ Dieses Projekt wird von Katharina Heller allein entwickelt und gepflegt.
 
 ---
 ---
-## Table of Contents
+# Table of Contents
 
 1. **Overview**
 2. **Installation Guide**
@@ -52,6 +52,7 @@ Dieses Projekt wird von Katharina Heller allein entwickelt und gepflegt.
     1. Daily Programming Tasks
     2. Discussions
 4. **Contributors**
+5. **License**
 
 ---
 
@@ -85,3 +86,9 @@ Further explanations of code principles, motivations, and fundamental concepts c
 ## 4. Contributors
 
 This project is solely developed and maintained by Katharina Heller.
+
+---
+
+## 5. License
+
+This project is licensed under the [MIT License](LICENSE). See the [LICENSE](LICENSE) file for more information.
