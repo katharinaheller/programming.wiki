@@ -5,7 +5,7 @@ Installationsanleitung
 Verwendung
 Beitragende
 1. Überblick
-Dieses Repository dient als zentraler Ort für die täglichen Programmierübungen und Diskussionen von [dein Name]. Hier werden die Fortschritte, Konzepte und Ziele der Arbeit dokumentiert und können von anderen eingesehen werden.
+Dieses Repository dient als zentraler Ort für die täglichen Programmierübungen und Diskussionen von Katharina Heller. Hier werden die Fortschritte, Konzepte und Ziele der Arbeit dokumentiert und können von anderen eingesehen werden.
 
 2. Installationsanleitung
 Um die Inhalte dieses Repositories auf deinem lokalen System zu nutzen, folge diesen Schritten:
