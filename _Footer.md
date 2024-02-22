@@ -42,3 +42,46 @@ Weitere Erklärungen zu den Code-Prinzipien, Motivationen und grundlegenden Konz
 
 Dieses Projekt wird von Katharina Heller allein entwickelt und gepflegt.
 
+---
+---
+# Table of Contents
+
+1. **Overview**
+2. **Installation Guide**
+3. **Usage**
+    1. Daily Programming Tasks
+    2. Discussions
+4. **Contributors**
+
+---
+
+## 1. Overview
+
+This repository serves as a central location for Katharina Heller's daily programming exercises and discussions. Here, the progress, concepts, and goals of the work are documented and can be viewed by others.
+
+---
+
+## 2. Installation Guide
+
+To utilize the contents of this repository on your local system, follow these steps:
+
+1. Clone the repository: `git clone https://github.com/katharinaheller/programmieren.git`
+2. Open the `.daily_programming` directory to access the daily programming tasks.
+
+---
+
+## 3. Usage
+
+### 3.1 Daily Programming Tasks
+
+The daily programming tasks are located in the `.daily_programming` directory. They are organized by week numbers and contain the task descriptions as well as the code used for solutions.
+
+### 3.2 Discussions
+
+Further explanations of code principles, motivations, and fundamental concepts can be found in the discussions. These can be viewed at the following link: [Link to Discussions](https://github.com/katharinaheller/programmieren/discussions)
+
+---
+
+## 4. Contributors
+
+This project is solely developed and maintained by Katharina Heller.
