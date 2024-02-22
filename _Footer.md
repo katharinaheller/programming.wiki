@@ -1,4 +1,4 @@
-# Willkommen zum Wiki des Programmieren
+
 
 ## Inhaltsverzeichnis
 
